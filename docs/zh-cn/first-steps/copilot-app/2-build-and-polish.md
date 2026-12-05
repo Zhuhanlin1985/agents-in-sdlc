@@ -20,7 +20,7 @@ lastUpdated: 2026-09-28
 在 `space-quiz` 会话中发送以下提示词：
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with emoji reaction at the end. Center in a narrow column. Single index.html, no server/dependencies. Polished, sans-serif, 14–16px body, prefers-color-scheme. Open in the integrated browser.
+创建一个太空探索测验，包含 10道题、进度条、分数计数器，以及彩色动画反馈（正确为绿色，错误时红色抖动）。结束时显示带 emoji 反应的结果界面。居中显示在窄列中。使用单个 index.html，不使用服务器或依赖项。采用精致的无衬线字体，正文为 14–16px，并遵循 prefers-color-scheme。在集成浏览器中打开。
 ```
 
 智能体完成后，尝试回答几道题，并确认：
@@ -42,7 +42,7 @@ Create a space exploration quiz with 10 questions, a progress bar, score counter
 3. 发送以下提示词：
 
    ```plaintext
-   Make the selected element feel more like a mission-control display. Keep it accessible and preserve the existing light and dark themes.
+   让选中的元素更像任务控制台。保持无障碍，并保留现有浅色和深色主题。
    ```
 
 4. 观察集成浏览器刷新，并验证更改。

@@ -21,7 +21,7 @@ Plan 模式会调查工作区并编写实现计划，而不改动文件。
 3. 用以下提示词描述下一个功能，让 Copilot 调查工作区：
 
    ```plaintext
-   Plan how to add a review screen that shows every question with the answer I chose. Investigate the existing quiz, list the changes you would make, call out accessibility and single-file risks, and stop before editing.
+   规划如何添加一个复习界面，列出每道题以及我选择的答案。请调查现有测验，列出拟更改的文件，并指出无障碍性和单文件结构风险，但先不要编辑。
    ```
 
 4. 阅读计划并要求调整，然后切回 **Agent** 来实现。

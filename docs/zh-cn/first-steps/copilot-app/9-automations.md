@@ -25,7 +25,7 @@ lastUpdated: 2026-09-28
 3. 输入以下提示词：
 
    ```plaintext
-   Review the latest GitHub issues created and still open in the last week, and provide a summary table ranked by severity and priority.
+审查过去一周内创建且仍处于打开状态的最新 GitHub议题，并按严重程度和优先级提供汇总表格。
    ```
 
 4. 将会话模式设为 **Autopilot**。

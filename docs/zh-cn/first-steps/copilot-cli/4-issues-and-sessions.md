@@ -20,7 +20,7 @@ lastUpdated: 2026-09-28
 发送以下提示词：
 
 ```plaintext
-Review the space quiz and create three focused GitHub issues with clear titles, user-focused descriptions, and acceptance criteria. Do not implement them yet.
+审查太空测验并创建三个聚焦的 GitHub议题，每个议题要有清晰标题、面向用户的说明和验收标准。暂时不要实现。
 ```
 
 ## 在当前会话中处理第一个议题

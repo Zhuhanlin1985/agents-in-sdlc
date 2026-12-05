@@ -22,7 +22,7 @@ lastUpdated: 2026-10-05
 发送以下提示词：
 
 ```plaintext
-Initialize this folder as a Git repository, create an initial commit, and create a new public GitHub repository named space-quiz in my account. Push the current branch and set it as the default branch. Refresh the project within this app so the GitHub project is linked.
+将此文件夹初始化为 Git仓库并创建初始提交，在我的账户中创建名为 space-quiz 的公开 GitHub仓库。推送当前分支并将其设为默认分支，然后在此应用中刷新项目，使其链接到 GitHub项目。
 ```
 
 智能体完成后：

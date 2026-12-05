@@ -19,7 +19,7 @@ lastUpdated: 2026-09-28
 在 Copilot Chat 中发送以下提示词：
 
 ```plaintext
-Create a colorful, accessible space exploration quiz with 10 questions in a single index.html. Add a progress bar, score counter, animated correct and incorrect feedback, and a results screen. Use no server or dependencies. Open it in the VS Code integrated browser.
+在单个 index.html 中创建一个包含 10道题、色彩丰富且无障碍的太空探索测验。添加进度条、分数计数器、带动画的正确和错误反馈以及结果界面。不要使用服务器或依赖项，并在 VS Code 集成浏览器中打开。
 ```
 
 1. 在编辑器中审查生成的文件。
@@ -35,7 +35,7 @@ Create a colorful, accessible space exploration quiz with 10 questions in a sing
 3. 发送以下提示词，并观察预览重新加载：
 
    ```plaintext
-   Using the selected element, make the answer buttons feel more tactile: add a subtle press state, a clearer focus ring for keyboard users, and a smoother transition into the correct and incorrect colors. Change nothing else.
+   根据选中的元素，让答案按钮的触感更明显：添加细微的按下状态，为键盘用户提供更清晰的焦点环，并平滑过渡到正确和错误状态的颜色。不要更改其他内容。
    ```
 
 4. 保留更改之前，先在 **Source Control** 中查看差异。

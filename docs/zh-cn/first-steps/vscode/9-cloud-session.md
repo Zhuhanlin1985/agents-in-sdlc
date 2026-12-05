@@ -27,7 +27,7 @@ lastUpdated: 2026-10-05
 2. 启动新会话，提供一个可独立完成、验收标准明确的功能：
 
    ```plaintext
-   Add a theme picker to the space quiz with three named themes: Deep Space, Launch Pad, and Lunar. Persist the choice in localStorage, keep everything in the single index.html with no dependencies, keep contrast accessible in every theme, and open a pull request when the tests pass.
+   为太空测验添加主题选择器，提供三个命名主题：Deep Space、Launch Pad 和 Lunar。使用 localStorage 保存选择；所有内容保持在单个 index.html 中且不添加依赖；确保每个主题的对比度符合无障碍要求；测试通过后打开拉取请求。
    ```
 
 3. 合上笔记本电脑。工作会继续在 GitHub 上运行，并以拉取请求交付。

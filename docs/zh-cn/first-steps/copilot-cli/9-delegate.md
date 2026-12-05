@@ -22,7 +22,7 @@ lastUpdated: 2026-10-05
 运行 `/delegate`，委派以下任务：
 
 ```plaintext
-Delegate this: add a shareable mission report to the space quiz. At the end of a run, generate a compact summary card with the score, a rank title based on the percentage, and the slowest question. Add a Copy result button that puts a short plain-text version on the clipboard. Keep it in the single index.html with no dependencies, keep it keyboard accessible, and report back with what changed.
+委派此任务：为太空测验添加可分享的任务报告。在一次运行结束时，生成包含分数、按百分比划分的等级名称和最慢答题项的精简摘要卡片。添加 **Copy result**按钮，将简短纯文本版本复制到剪贴板。继续保留在单个 index.html中且不添加依赖，确保键盘无障碍，并报告具体更改。
 ```
 
 1. 在委派任务运行时，继续在主会话中工作。
